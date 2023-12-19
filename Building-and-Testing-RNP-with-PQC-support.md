@@ -18,6 +18,9 @@
     * `ENABLE_CRYPTO_PQC`
   * Then type `c` (for configure) and `g` (for generate) (should complete without errors)
 * `make -j10` (provide number of cores on your machine)
+
+# Testing RNP
+* stay in the `build` directory
 * Run unit tests
   * `ctest -j4` (use desired number of parallel jobs)
 * Generate and use keys

@@ -33,8 +33,16 @@
     * `./src/rnp/rnp --encrypt -r <uid/keyid/fingerprint> --sign --armor --homedir /path/to/rnp_home_dir Makefile`
     * `./src/rnp/rnp --decrypt --homedir /path/to/rnp_home_dir Makefile.asc`
       * provide a different filename for the decryption output and afterwards compare the files
-    
 
+# Known issues
 
+## Failing unit test due to Botan version
 
+The test `cli_tests-Misc` may fail since it apparently checks the system Botan version instead of the one linked to RNP, as suggested be the following test output:
+```
+267: /usr/bin/botan version
+267: 
+267: 2.17.3
+267: FAIL
+``` 
 

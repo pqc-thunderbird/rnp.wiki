@@ -1,15 +1,14 @@
 # Building RNP with PQC support
 
 * `sudo apt-get install cmake cmake-curses-gui` (for Debian based distributions)
-* `git clone git@github.com:falko-strenzke/botan.git`
+* `git clone [git@github.com:falko-strenzke/botan.git](https://github.com/randombit/botan.git)`
 * `cd botan`
-* `git checkout kmac_05_23`
 * ` ./configure.py`
 * `make -j10` (provide number of cores on your machine)
 * `cd ..`
 * `git clone git@github.com:pqc-thunderbird/rnp.git`
 * `cd rnp`
-* `git checkout v6_pqc_2306`
+* `git checkout fixes-for-pqc-and-crypto-refresh`
 * `git submodule update --init --recursive`
 * `cmake -S . -B build/ -DBOTAN_INCLUDE_DIR=/INSERT-PATH/botan/build/include -DBOTAN_LIBRARY=/INSERT-PATH/botan/libbotan-3.so` (set the absolute path to where Botan is checked out)
 * `cd build`

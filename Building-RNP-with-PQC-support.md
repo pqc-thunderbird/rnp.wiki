@@ -1,7 +1,7 @@
 # Building RNP with PQC support
 
 * `sudo apt-get install cmake cmake-curses-gui` (for Debian based distributions)
-* `git clone [git@github.com:falko-strenzke/botan.git](https://github.com/randombit/botan.git)`
+* `git clone https://github.com/randombit/botan.git`
 * `cd botan`
 * ` ./configure.py`
 * `make -j10` (provide number of cores on your machine)

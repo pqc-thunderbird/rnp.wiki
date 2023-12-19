@@ -25,8 +25,9 @@
   * `./src/rnpkeys/rnpkeys -g --expert --homedir /path/to/rnp_home_dir`
     * choose the desired key type, e.g., 30
   * `./src/rnpkeys/rnpkeys --list-keys --homedir  /path/to/rnp_home_dir`
+    * note the uid, keyid, or fingerprint of the key
   * encrypt and sign a file, then decrypt (with signature verification):
-    * `./src/rnp/rnp --encrypt -r 743fd778769a6fd5 --sign --armor --homedir /path/to/rnp_home_dir Makefile`
+    * `./src/rnp/rnp --encrypt -r <uid/keyid/fingerprint> --sign --armor --homedir /path/to/rnp_home_dir Makefile`
     * `./src/rnp/rnp --decrypt --homedir /path/to/rnp_home_dir Makefile.asc`
       * provide a different filename for the decryption output and afterwards compare the files
     

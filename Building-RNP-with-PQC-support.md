@@ -18,7 +18,19 @@
     * `ENABLE_CRYPTO_PQC`
   * Then type `c` (for configure) and `g` (for generate) (should complete without errors)
 * `make -j10` (provide number of cores on your machine)
-* `ctest -j4` (use desired number of parallel jobs)
+* Run unit tests
+  * `ctest -j4` (use desired number of parallel jobs)
+* Generate and use keys
+  * create a new empty directory `/path/to/rnp_home_dir` for testing purposes
+  * `./src/rnpkeys/rnpkeys -g --expert --homedir /path/to/rnp_home_dir`
+    * choose the desired key type, e.g., 30
+  * `./src/rnpkeys/rnpkeys --list-keys --homedir  /path/to/rnp_home_dir`
+  * encrypt and sign a file, then decrypt (with signature verification):
+    * `./src/rnp/rnp --encrypt -r 743fd778769a6fd5 --sign --armor --homedir /path/to/rnp_home_dir Makefile`
+    * `./src/rnp/rnp --decrypt --homedir /path/to/rnp_home_dir Makefile.asc`
+      * provide a different filename for the decryption output and afterwards compare the files
+    
+
 
 
 

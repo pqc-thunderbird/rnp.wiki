@@ -46,3 +46,4 @@ The test `cli_tests-Misc` may fail since it apparently checks the system Botan v
 267: FAIL
 ``` 
 
+The responsible test code resides in the file `rnp/src/tests/cli_tests.py`.

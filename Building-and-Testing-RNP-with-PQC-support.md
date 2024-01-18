@@ -1,6 +1,7 @@
 # Building RNP with PQC support
 
-* `sudo apt-get install cmake cmake-curses-gui` (for Debian based distributions)
+* `sudo apt-get install cmake cmake-curses-gui libjson-c-dev` (for Debian based distributions)
+  * Depending on your system configuration, it might also be necessary to install the package `asciidoctor`.
 * `git clone https://github.com/randombit/botan.git`
 * `cd botan`
 * ` ./configure.py`

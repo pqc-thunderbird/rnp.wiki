@@ -4,7 +4,7 @@
   * Depending on your system configuration, it might also be necessary to install the package `asciidoctor`.
 * `git clone https://github.com/randombit/botan.git`
 * `cd botan`
-* git checkout 3.2.0
+* `git checkout 3.2.0`
 * ` ./configure.py`
 * `make -j10` (provide number of cores on your machine)
 * `cd ..`

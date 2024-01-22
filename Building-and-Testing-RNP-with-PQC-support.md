@@ -17,7 +17,7 @@
 * `ccmake .`
   * In the dialogue set both of these features to the value `On`
     * `ENABLE_CRYPTO_REFRESH`
-    * `ENABLE_CRYPTO_PQC`
+    * `ENABLE_PQC`
   * Then type `c` (for configure) and `g` (for generate) (should complete without errors)
 * `make -j10` (provide number of cores on your machine)
 

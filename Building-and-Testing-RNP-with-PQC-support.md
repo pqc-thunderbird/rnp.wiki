@@ -33,7 +33,7 @@
     * note the uid, keyid, or fingerprint of the key
   * encrypt and sign a file, then decrypt (with signature verification):
     * `./src/rnp/rnp --encrypt -r <uid/keyid/fingerprint> --sign --armor --homedir /path/to/rnp_home_dir Makefile`
-      * optionally, a specific signing key can be chosen by writing `-u <uid/keyid/fingerprint` after `--sign`.
+      * optionally, a specific signing key can be chosen by writing `-u <uid/keyid/fingerprint>` after `--sign`.
     * `./src/rnp/rnp --decrypt --homedir /path/to/rnp_home_dir Makefile.asc`
       * provide a different filename for the decryption output and afterwards compare the files
 

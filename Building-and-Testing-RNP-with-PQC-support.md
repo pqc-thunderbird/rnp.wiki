@@ -8,9 +8,9 @@
 * ` ./configure.py`
 * `make -j10` (provide number of cores on your machine)
 * `cd ..`
-* `git clone git@github.com:pqc-thunderbird/rnp.git`
+* `git clone git@github.com:TJ-91/rnp.git`
 * `cd rnp`
-* `git checkout fixes-for-pqc-and-crypto-refresh`
+* `git checkout pqc-ui`
 * `git submodule update --init --recursive`
 * `cmake -S . -B build/ -DBOTAN_INCLUDE_DIR=/INSERT-PATH/botan/build/include -DBOTAN_LIBRARY=/INSERT-PATH/botan/libbotan-3.so` (set the absolute path to where Botan is checked out)
 * `cd build`
@@ -33,6 +33,7 @@
     * note the uid, keyid, or fingerprint of the key
   * encrypt and sign a file, then decrypt (with signature verification):
     * `./src/rnp/rnp --encrypt -r <uid/keyid/fingerprint> --sign --armor --homedir /path/to/rnp_home_dir Makefile`
+      * optionally, a specific signing key can be chosen by writing `-u <uid/keyid/fingerprint` after `--sign`.
     * `./src/rnp/rnp --decrypt --homedir /path/to/rnp_home_dir Makefile.asc`
       * provide a different filename for the decryption output and afterwards compare the files
 

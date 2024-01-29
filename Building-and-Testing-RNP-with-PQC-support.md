@@ -8,18 +8,23 @@
 * ` ./configure.py`
 * `make -j10` (provide number of cores on your machine)
 * `cd ..`
-* `git clone git@github.com:TJ-91/rnp.git`
-* `cd rnp`
-* `git checkout pqc-ui`
-* `git submodule update --init --recursive`
-* `cmake -S . -B build/ -DBOTAN_INCLUDE_DIR=/INSERT-PATH/botan/build/include -DBOTAN_LIBRARY=/INSERT-PATH/botan/libbotan-3.so` (set the absolute path to where Botan is checked out)
-* `cd build`
-* `ccmake .`
-  * In the dialogue set both of these features to the value `On`
-    * `ENABLE_CRYPTO_REFRESH`
-    * `ENABLE_PQC`
-  * Then type `c` (for configure) and `g` (for generate) (should complete without errors)
-* `make -j10` (provide number of cores on your machine)
+* get the code – variant 1: draw code from github
+  * `git clone git@github.com:TJ-91/rnp.git`
+  * `cd rnp`
+  * `git checkout pqc-ui`
+  * `git submodule update --init --recursive`
+* get the code – variant 2: use provided zip file
+  * `unzip <filename of the provided zip archive>` (when you read this manual, you most likely have already done this step)
+  * `cd rnp`
+* Then continue with building the library
+  * `cmake -S . -B build/ -DBOTAN_INCLUDE_DIR=/INSERT-PATH/botan/build/include -DBOTAN_LIBRARY=/INSERT-PATH/botan/libbotan-3.so` (set the absolute path to where Botan is checked out)
+  * `cd build`
+  * `ccmake .`
+    * In the dialogue set both of these features to the value `On`
+      * `ENABLE_CRYPTO_REFRESH`
+      * `ENABLE_PQC`
+    * Then type `c` (for configure) and `g` (for generate) (should complete without errors)
+  * `make -j10` (provide number of cores on your machine)
 
 # Testing RNP
 * stay in the `build` directory
@@ -50,3 +55,4 @@ The test `cli_tests-Misc` may fail since it apparently checks the system Botan v
 ``` 
 
 The responsible test code resides in the file `rnp/src/tests/cli_tests.py`.
+

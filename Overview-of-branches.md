@@ -17,3 +17,4 @@ Active / unmerged:
   * No PR to parent project yet, based on `pqc-cli-tests`
   * Address issue #70 and change to three non-parametrized SPHINCS+ algorithms
   * implement SHA3-based KDF
+* fix deprecated Kyber warnings: https://github.com/rnpgp/rnp/pull/2249

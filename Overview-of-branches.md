@@ -22,3 +22,4 @@ Active / unmerged:
   * When building with Botan 3.4 or higher, X448/Ed448 is enabled and used for PQC combinations
   * Based on main, needs to be rebased on pqc-cli-tests to actually work correctly due to the issue fixed there. Needs to adapt the python ui tests.
   * PR not yet planned
+  * Consider the branch `update-draft-03-cherrypick-x448-ed448`. Cherry-picked commits from add-ed448-x448 to `update-draft-03` and resolve conflicts and adjust cli ui test.

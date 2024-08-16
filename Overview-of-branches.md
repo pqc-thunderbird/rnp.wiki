@@ -25,6 +25,7 @@ Active / unmerged:
 * [fix-v6-key-sig-justus](https://github.com/pqc-thunderbird/rnp/tree/fix-v6-key-sig-justus)
   * based on main branch directly
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2261
-* [update-draft-03-cherrypick-x448-ed448](https://github.com/pqc-thunderbird/rnp/tree/update-draft-03-cherrypick-x448-ed448) 
+* [update-draft-03-cherrypick-x448-ed448-cherrypick-fix-v5-v6-sigs8](https://github.com/pqc-thunderbird/rnp/tree/update-draft-03-cherrypick-x448-ed448-cherrypick-fix-v5-v6-sigs) 
   * Cherry-picked commits from add-ed448-x448 to `update-draft-03` and resolve conflicts and adjust cli ui test.
+  * Cherry-picked `fix-v6-key-sig-justus`
   * This is the code base that is the candidate for being delivered as part the AP 6.

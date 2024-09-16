@@ -29,5 +29,5 @@ Active / unmerged:
   * Cherry-picked commits from add-ed448-x448 to `update-draft-03` and resolve conflicts and adjust cli ui test.
   * Cherry-picked `fix-v6-key-sig-justus`
   * This is the code base that is the candidate for being delivered as part the AP 6.
-* argon2:
-  * In-Progress, no PR planned yet
+* [argon2](https://github.com/pqc-thunderbird/rnp/tree/argon2):
+  * Code is in progress, no PR planned yet

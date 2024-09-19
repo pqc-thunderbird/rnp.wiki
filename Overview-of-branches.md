@@ -1,6 +1,6 @@
 Active / unmerged:
 * [pqc-cli-tests](https://github.com/pqc-thunderbird/rnp/tree/pqc-cli-tests)
-  * based on parent's main branch
+  * based on parent's main branch (rebased to upstream main on 2024-09-19)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2221
   * CLI tests for PQC (keygen + sign/enc + vfy/dec roundtrip)
   * fix for v6 PKESK generation

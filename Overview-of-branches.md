@@ -6,7 +6,7 @@ Active / unmerged:
   * fix for v6 PKESK generation
   * prefer PQC subkeys over non-PQC subkeys
 * [add-v6-skesk](https://github.com/TJ-91/rnp/tree/add-v6-skesk)
-  * PR to parent project: https://github.com/rnpgp/rnp/pull/2207
+  * PR to parent project: https://github.com/rnpgp/rnp/pull/2207 (rebased to upstream main on 2024-09-20)
   * add parsing/generating and processing of v6 SKESK
   * Add `--enable-v6-skesk` CLI option and corresponding `rnp_op_encrypt_enable_skesk_v6()` call
 * [feature-subpkt-v4-cert](https://github.com/pqc-thunderbird/rnp/tree/feature-subpkt-v4-cert)

@@ -23,7 +23,7 @@ Active / unmerged:
   * Based on main, needs to be rebased on pqc-cli-tests to actually work correctly due to the issue fixed there. Needs to adapt the python ui tests.
   * PR not yet planned
 * [fix-v6-key-sig-justus](https://github.com/pqc-thunderbird/rnp/tree/fix-v6-key-sig-justus)
-  * based on main branch directly
+  * based on main branch directly (rebased to upstream main on 2024-09-20)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2261
 * [update-draft-03-cherrypick-x448-ed448-cherrypick-fix-v5-v6-sigs](https://github.com/pqc-thunderbird/rnp/tree/update-draft-03-cherrypick-x448-ed448-cherrypick-fix-v5-v6-sigs) 
   * Cherry-picked commits from add-ed448-x448 to `update-draft-03` and resolve conflicts and adjust cli ui test.

@@ -25,9 +25,11 @@ Active / unmerged:
 * [fix-v6-key-sig-justus](https://github.com/pqc-thunderbird/rnp/tree/fix-v6-key-sig-justus)
   * based on main branch directly (rebased to upstream main on 2024-09-20)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2261
+* [argon2](https://github.com/pqc-thunderbird/rnp/tree/argon2):
+  * Code is in progress, no PR planned yet
+
+Inactive or merged:
 * [update-draft-03-cherrypick-x448-ed448-cherrypick-fix-v5-v6-sigs](https://github.com/pqc-thunderbird/rnp/tree/update-draft-03-cherrypick-x448-ed448-cherrypick-fix-v5-v6-sigs) 
   * Cherry-picked commits from add-ed448-x448 to `update-draft-03` and resolve conflicts and adjust cli ui test.
   * Cherry-picked `fix-v6-key-sig-justus`
   * This is the code base that is the candidate for being delivered as part the AP 6.
-* [argon2](https://github.com/pqc-thunderbird/rnp/tree/argon2):
-  * Code is in progress, no PR planned yet

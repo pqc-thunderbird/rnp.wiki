@@ -13,10 +13,8 @@ Active / unmerged:
   * No PR to parent project yet
   * Include Features subpacket for v4 certificates (when C-R is enabled) 
   * See #64 
-* [update-draft-03](https://github.com/pqc-thunderbird/rnp/tree/update-draft-03)
-  * No PR to parent project yet, based on `pqc-cli-tests`
-  * Address issue #70 and change to three non-parametrized SPHINCS+ algorithms
-  * implement SHA3-based KDF
+* [update-draft-05](https://github.com/pqc-thunderbird/rnp/tree/update-draft-05)
+  * based on `pqc-cli-tests` (30.09.24)
 * fix deprecated Kyber warnings: https://github.com/rnpgp/rnp/pull/2249
 * [add-ed448-x448](https://github.com/pqc-thunderbird/rnp/tree/add-ed448-x448)
   * When building with Botan 3.4 or higher, X448/Ed448 is enabled and used for PQC combinations
@@ -28,8 +26,16 @@ Active / unmerged:
 * [argon2](https://github.com/pqc-thunderbird/rnp/tree/argon2):
   * Code is in progress, no PR planned yet
 
-Inactive or merged:
+Inactive:
 * [update-draft-03-cherrypick-x448-ed448-cherrypick-fix-v5-v6-sigs](https://github.com/pqc-thunderbird/rnp/tree/update-draft-03-cherrypick-x448-ed448-cherrypick-fix-v5-v6-sigs) 
   * Cherry-picked commits from add-ed448-x448 to `update-draft-03` and resolve conflicts and adjust cli ui test.
   * Cherry-picked `fix-v6-key-sig-justus`
   * This is the code base that is the candidate for being delivered as part the AP 6.
+* [update-draft-03](https://github.com/pqc-thunderbird/rnp/tree/update-draft-03)
+  * inactive, replaced by new branch `update-draft-05` which transfers the relevant changes
+  * based on `pqc-cli-tests`
+  * Address issue #70 and change to three non-parametrized SPHINCS+ algorithms
+  * implement SHA3-based KDF
+
+
+Merged:

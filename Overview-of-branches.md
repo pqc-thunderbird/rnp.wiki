@@ -15,6 +15,7 @@ Active / unmerged:
   * See #64 
 * [update-draft-05](https://github.com/pqc-thunderbird/rnp/tree/update-draft-05)
   * based on `pqc-cli-tests` (30.09.24)
+  * requires Botan 3.6 (to-be-released), use https://github.com/TJ-91/botan/tree/nist-pqc-final (merges open PRs)
 * [add-ed448-x448](https://github.com/pqc-thunderbird/rnp/tree/add-ed448-x448)
   * When building with Botan 3.4 or higher, X448/Ed448 is enabled and used for PQC combinations
   * Based on main, needs to be rebased on pqc-cli-tests to actually work correctly due to the issue fixed there. Needs to adapt the python ui tests.

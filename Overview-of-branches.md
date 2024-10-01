@@ -15,7 +15,6 @@ Active / unmerged:
   * See #64 
 * [update-draft-05](https://github.com/pqc-thunderbird/rnp/tree/update-draft-05)
   * based on `pqc-cli-tests` (30.09.24)
-* fix deprecated Kyber warnings: https://github.com/rnpgp/rnp/pull/2249
 * [add-ed448-x448](https://github.com/pqc-thunderbird/rnp/tree/add-ed448-x448)
   * When building with Botan 3.4 or higher, X448/Ed448 is enabled and used for PQC combinations
   * Based on main, needs to be rebased on pqc-cli-tests to actually work correctly due to the issue fixed there. Needs to adapt the python ui tests.
@@ -36,6 +35,8 @@ Inactive:
   * based on `pqc-cli-tests`
   * Address issue #70 and change to three non-parametrized SPHINCS+ algorithms
   * implement SHA3-based KDF
+* fix deprecated Kyber warnings: https://github.com/rnpgp/rnp/pull/2249
+  * closed since will be changed soon again when final NIST PQC standards are available in Botan
 
 
 Merged:

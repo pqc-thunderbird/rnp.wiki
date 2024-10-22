@@ -17,10 +17,6 @@ Active / unmerged:
   * based on `pqc-cli-tests` (30.09.24)
   * requires Botan 3.6 (to-be-released), ~use https://github.com/TJ-91/botan/tree/nist-pqc-final (merges open PRs)~
     * can use Commit `e70e1bf` (Botan master branch)
-* [add-ed448-x448](https://github.com/pqc-thunderbird/rnp/tree/add-ed448-x448)
-  * When building with Botan 3.4 or higher, X448/Ed448 is enabled and used for PQC combinations
-  * Based on main, needs to be rebased on pqc-cli-tests to actually work correctly due to the issue fixed there. Needs to adapt the python ui tests.
-  * PR not yet planned
 * [fix-v6-key-sig-justus](https://github.com/pqc-thunderbird/rnp/tree/fix-v6-key-sig-justus)
   * based on main branch directly (rebased to upstream main on 2024-09-20)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2261
@@ -39,6 +35,7 @@ Inactive:
   * implement SHA3-based KDF
 * fix deprecated Kyber warnings: https://github.com/rnpgp/rnp/pull/2249
   * closed since will be changed soon again when final NIST PQC standards are available in Botan
-
+* [add-ed448-x448](https://github.com/pqc-thunderbird/rnp/tree/add-ed448-x448)
+  * now integrated in update-draft-05
 
 Merged:

@@ -21,13 +21,11 @@ Inactive:
   * This is the code base that is the candidate for being delivered as part the AP 6.
 * [update-draft-03](https://github.com/pqc-thunderbird/rnp/tree/update-draft-03)
   * inactive, replaced by new branch `update-draft-05` which transfers the relevant changes
-  * based on `pqc-cli-tests`
-  * Address issue #70 and change to three non-parametrized SPHINCS+ algorithms
-  * implement SHA3-based KDF
 * fix deprecated Kyber warnings: https://github.com/rnpgp/rnp/pull/2249
   * closed since will be changed soon again when final NIST PQC standards are available in Botan
 * [add-ed448-x448](https://github.com/pqc-thunderbird/rnp/tree/add-ed448-x448)
   * now integrated in update-draft-05
+* update-draft-05-fixed: An intermediate update-draft-05 version for use in Proton's PQC interop test
 
 Merged:
 * [pqc-cli-tests](https://github.com/pqc-thunderbird/rnp/tree/pqc-cli-tests)

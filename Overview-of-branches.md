@@ -1,10 +1,4 @@
 Active / unmerged:
-* [pqc-cli-tests](https://github.com/pqc-thunderbird/rnp/tree/pqc-cli-tests)
-  * based on parent's main branch (rebased to upstream main on 2024-09-19)
-  * PR to parent project: https://github.com/rnpgp/rnp/pull/2221
-  * CLI tests for PQC (keygen + sign/enc + vfy/dec roundtrip)
-  * fix for v6 PKESK generation
-  * prefer PQC subkeys over non-PQC subkeys
 * [add-v6-skesk](https://github.com/TJ-91/rnp/tree/add-v6-skesk)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2207 (rebased to upstream main on 2024-09-20)
   * add parsing/generating and processing of v6 SKESK
@@ -14,12 +8,9 @@ Active / unmerged:
   * Include Features subpacket for v4 certificates (when C-R is enabled) 
   * See #64 
 * [update-draft-05](https://github.com/pqc-thunderbird/rnp/tree/update-draft-05)
-  * based on `pqc-cli-tests` (30.09.24)
+  * rebased on upstream main (30.10.24)
   * requires Botan 3.6 (to-be-released), ~use https://github.com/TJ-91/botan/tree/nist-pqc-final (merges open PRs)~
     * can use Commit `e70e1bf` (Botan master branch)
-* [fix-v6-key-sig-justus](https://github.com/pqc-thunderbird/rnp/tree/fix-v6-key-sig-justus)
-  * based on main branch directly (rebased to upstream main on 2024-09-20)
-  * PR to parent project: https://github.com/rnpgp/rnp/pull/2261
 * [argon2](https://github.com/pqc-thunderbird/rnp/tree/argon2):
   * Code is in progress, no PR planned yet
 
@@ -39,3 +30,7 @@ Inactive:
   * now integrated in update-draft-05
 
 Merged:
+* [pqc-cli-tests](https://github.com/pqc-thunderbird/rnp/tree/pqc-cli-tests)
+  * PR to parent project: https://github.com/rnpgp/rnp/pull/2221
+* [fix-v6-key-sig-justus](https://github.com/pqc-thunderbird/rnp/tree/fix-v6-key-sig-justus)
+  * PR to parent project: https://github.com/rnpgp/rnp/pull/2261

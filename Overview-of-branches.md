@@ -7,10 +7,8 @@ Active / unmerged:
   * No PR to parent project yet
   * Include Features subpacket for v4 certificates (when C-R is enabled) 
   * See #64 
-* [update-draft-05](https://github.com/pqc-thunderbird/rnp/tree/update-draft-05)
-  * rebased on upstream main (30.10.24)
-  * requires Botan 3.6 (to-be-released), ~use https://github.com/TJ-91/botan/tree/nist-pqc-final (merges open PRs)~
-    * can use Commit `e70e1bf` (Botan master branch)
+* [update-draft-06](https://github.com/pqc-thunderbird/rnp/tree/update-draft-06)
+  * requires Botan 3.6 (to-be-released), use Commit `e70e1bf` on Botan master branch
 * [argon2](https://github.com/pqc-thunderbird/rnp/tree/argon2):
   * Code is in progress, no PR planned yet
 
@@ -26,6 +24,8 @@ Inactive:
 * [add-ed448-x448](https://github.com/pqc-thunderbird/rnp/tree/add-ed448-x448)
   * now integrated in update-draft-05
 * update-draft-05-fixed: An intermediate update-draft-05 version for use in Proton's PQC interop test
+* [update-draft-05](https://github.com/pqc-thunderbird/rnp/tree/update-draft-05)
+  * replaced by update-draft-06
 
 Merged:
 * [pqc-cli-tests](https://github.com/pqc-thunderbird/rnp/tree/pqc-cli-tests)

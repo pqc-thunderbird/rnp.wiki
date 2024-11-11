@@ -6,10 +6,12 @@ Active / unmerged:
 * [feature-subpkt-v4-cert](https://github.com/pqc-thunderbird/rnp/tree/feature-subpkt-v4-cert)
   * No PR to parent project yet
   * Include Features subpacket for v4 certificates (when C-R is enabled) 
-  * See #64 
+  * See #64
 * [update-draft-06](https://github.com/pqc-thunderbird/rnp/tree/update-draft-06)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2287
   * requires Botan 3.6 (to-be-released), use Commit `e70e1bf` on Botan master branch
+* [update-draft-07](https://github.com/pqc-thunderbird/rnp/tree/update-draft-07)
+  * active development branch for next version.
 * [argon2](https://github.com/pqc-thunderbird/rnp/tree/argon2):
   * Code is in progress, no PR planned yet
 

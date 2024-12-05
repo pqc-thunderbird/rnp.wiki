@@ -12,6 +12,7 @@ Active / unmerged:
   * requires Botan 3.6 (to-be-released), use Commit `e70e1bf` on Botan master branch
 * [update-draft-07](https://github.com/pqc-thunderbird/rnp/tree/update-draft-07)
   * active development branch for next version.
+  * KMAC -> SHA3
 * [argon2-s2ku-aead](https://github.com/pqc-thunderbird/rnp/tree/argon2-s2ku-aead):
   * PR: https://github.com/rnpgp/rnp/pull/2296
   * (original branch was `argon2`)

@@ -13,6 +13,9 @@ Active / unmerged:
 * [update-draft-07](https://github.com/pqc-thunderbird/rnp/tree/update-draft-07)
   * active development branch for next version.
   * KMAC -> SHA3
+  * Fix: SPHINCS+ (submission) to final FIPS 205
+* [update-draft-08](https://github.com/pqc-thunderbird/rnp/tree/update-draft-08)
+  * active development branch for next version.
 * [argon2-s2ku-aead](https://github.com/pqc-thunderbird/rnp/tree/argon2-s2ku-aead):
   * PR: https://github.com/rnpgp/rnp/pull/2296
   * (original branch was `argon2`)

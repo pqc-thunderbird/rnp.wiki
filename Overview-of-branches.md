@@ -12,6 +12,7 @@ Active / unmerged:
   * requires Botan 3.6 (to-be-released), use Commit `e70e1bf` on Botan master branch
 * [update-draft-08](https://github.com/pqc-thunderbird/rnp/tree/update-draft-08)
   * active development branch for next version.
+  * assings mlkem code points; removes hash binding
   * fixes: check for SEIPDv2 feature flag when encrypting
 * [argon2-s2ku-aead](https://github.com/pqc-thunderbird/rnp/tree/argon2-s2ku-aead):
   * PR: https://github.com/rnpgp/rnp/pull/2296

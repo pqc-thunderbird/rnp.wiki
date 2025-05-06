@@ -10,9 +10,6 @@ Active / unmerged:
 * [update-draft-06](https://github.com/pqc-thunderbird/rnp/tree/update-draft-06)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2287
   * requires Botan 3.6 (to-be-released), use Commit `e70e1bf` on Botan master branch
-* [update-draft-08](https://github.com/pqc-thunderbird/rnp/tree/update-draft-08)
-  * assings mlkem code points; removes hash binding
-  * fixes: check for SEIPDv2 feature flag when encrypting
 * [update-draft-09](https://github.com/pqc-thunderbird/rnp/tree/update-draft-09)
   * active development branch for next version.
   * updates test vectors / tests
@@ -39,6 +36,10 @@ Inactive:
   * replaced by -08
   * KMAC -> SHA3
   * Fix: SPHINCS+ (submission) to final FIPS 205
+* [update-draft-08](https://github.com/pqc-thunderbird/rnp/tree/update-draft-08)
+  * replaced by update-draft-09
+  * assings mlkem code points; removes hash binding
+  * fixes: check for SEIPDv2 feature flag when encrypting
 
 Merged:
 * [pqc-cli-tests](https://github.com/pqc-thunderbird/rnp/tree/pqc-cli-tests)

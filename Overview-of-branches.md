@@ -10,9 +10,9 @@ Active / unmerged:
 * [update-draft-06](https://github.com/pqc-thunderbird/rnp/tree/update-draft-06)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2287
   * requires Botan 3.6 (to-be-released), use Commit `e70e1bf` on Botan master branch
-* [update-draft-09](https://github.com/pqc-thunderbird/rnp/tree/update-draft-09)
+* [update-draft-11](https://github.com/pqc-thunderbird/rnp/tree/update-draft-11)
   * active development branch for next version.
-  * updates test vectors / tests
+  * updates test vectors / tests and small draft changes
 * [argon2-s2ku-aead](https://github.com/pqc-thunderbird/rnp/tree/argon2-s2ku-aead):
   * PR: https://github.com/rnpgp/rnp/pull/2296
   * (original branch was `argon2`)

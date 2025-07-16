@@ -49,3 +49,5 @@ Merged:
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2221
 * [fix-v6-key-sig-justus](https://github.com/pqc-thunderbird/rnp/tree/fix-v6-key-sig-justus)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2261
+* [v6_pqc_2306](https://github.com/pqc-thunderbird/rnp/tree/v6_pqc_2306)
+  * PR to parent project: https://github.com/rnpgp/rnp/pull/2126

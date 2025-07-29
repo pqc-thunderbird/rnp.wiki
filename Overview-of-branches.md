@@ -1,20 +1,20 @@
 Active / unmerged:
-* [add-v6-skesk](https://github.com/TJ-91/rnp/tree/add-v6-skesk)
-  * PR to parent project: https://github.com/rnpgp/rnp/pull/2207 (rebased to upstream main on 2024-09-20)
-  * add parsing/generating and processing of v6 SKESK
-  * Add `--enable-v6-skesk` CLI option and corresponding `rnp_op_encrypt_enable_skesk_v6()` call
-* [feature-subpkt-v4-cert](https://github.com/pqc-thunderbird/rnp/tree/feature-subpkt-v4-cert)
-  * No PR to parent project yet
-  * Include Features subpacket for v4 certificates (when C-R is enabled) 
-  * See #64
 * [update-draft-12](https://github.com/pqc-thunderbird/rnp/tree/update-draft-12)
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2355
   * version that is compatible with the almost final draft version after WGLC
   * based on update-draft-11 but rebased on main branch (commit 0d5c2b9191b5d28968f4f32bbc36f26a616c6146, june 4th, 2025)
+* [add-v6-skesk](https://github.com/TJ-91/rnp/tree/add-v6-skesk)
+  * PR to parent project: https://github.com/rnpgp/rnp/pull/2207 (rebased to upstream main on 2024-09-20)
+  * add parsing/generating and processing of v6 SKESK
+  * Add `--enable-v6-skesk` CLI option and corresponding `rnp_op_encrypt_enable_skesk_v6()` call
 * [argon2-s2ku-aead](https://github.com/pqc-thunderbird/rnp/tree/argon2-s2ku-aead):
   * PR to parent project: https://github.com/rnpgp/rnp/pull/2296
   * (original branch was `argon2`)
   * Adds Argon2 S2K Specifier and S2K usage AEAD for key encryption and SKESKs.
+* [feature-subpkt-v4-cert](https://github.com/pqc-thunderbird/rnp/tree/feature-subpkt-v4-cert)
+  * No PR to parent project yet
+  * Include Features subpacket for v4 certificates (when C-R is enabled) 
+  * See #64
 
 Inactive:
 * [update-draft-11](https://github.com/pqc-thunderbird/rnp/tree/update-draft-11)

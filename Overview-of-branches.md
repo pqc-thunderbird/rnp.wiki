@@ -10,9 +10,6 @@ Active / unmerged:
 * [update-draft-12](https://github.com/pqc-thunderbird/rnp/tree/update-draft-12)
   * version that is compatible with the almost final draft version after WGLC
   * based on update-draft-11 but rebased on main branch (commit 0d5c2b9191b5d28968f4f32bbc36f26a616c6146, june 4th, 2025)
-* [update-draft-06](https://github.com/pqc-thunderbird/rnp/tree/update-draft-06)
-  * PR to parent project: https://github.com/rnpgp/rnp/pull/2287
-  * requires Botan 3.6 (to-be-released), use Commit `e70e1bf` on Botan master branch
 * [argon2-s2ku-aead](https://github.com/pqc-thunderbird/rnp/tree/argon2-s2ku-aead):
   * PR: https://github.com/rnpgp/rnp/pull/2296
   * (original branch was `argon2`)
@@ -43,6 +40,10 @@ Inactive:
   * replaced by update-draft-09
   * assings mlkem code points; removes hash binding
   * fixes: check for SEIPDv2 feature flag when encrypting
+* [update-draft-06](https://github.com/pqc-thunderbird/rnp/tree/update-draft-06)
+  * replaced by update-draft-12
+  * PR to parent project: https://github.com/rnpgp/rnp/pull/2287
+  * requires Botan 3.6 (to-be-released), use Commit `e70e1bf` on Botan master branch
 
 Merged:
 * [pqc-cli-tests](https://github.com/pqc-thunderbird/rnp/tree/pqc-cli-tests)
